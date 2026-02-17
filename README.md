@@ -1,1 +1,1 @@
-# my_recipe is a basic html recipes creating and managing recipes 
+# my_recipe is a basic html recipes managing recipes 
